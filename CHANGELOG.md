@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0
+
+- **Ventana aparte**: botón en la cabecera para sacar el Telegram de Foundry y llevarlo a otra pantalla; al cerrarla vuelve a Foundry.
+- **Textos guardados** (Dirección, botón ⚡): sin límite, con editar, borrar y buscar, y envío a uno o varios jugadores. Se guardan en el mundo, en el usuario; las plantillas anteriores se conservan.
+- Al enviar con Intro, el cursor se queda en la caja de mensaje.
+
 ## 1.2.2
 
 - **Privacidad**: cada usuario solo indexa, cuenta y recibe avisos de los mensajes de los que es destinatario o autor. Los demás jugadores ya no ven la barra azul ni oyen el sonido cuando alguien escribe a la Dirección.

@@ -35,7 +35,7 @@
   "MRTelegram.SearchAll": "Search all conversations",
   "MRTelegram.NoResults": "No results.",
   "MRTelegram.Bulk": "Private bulk send",
-  "MRTelegram.Templates": "Quick templates",
+  "MRTelegram.Templates": "Saved texts",
   "MRTelegram.Save": "Save",
   "MRTelegram.Notes": "Private notes",
   "MRTelegram.Accessibility": "Accessibility",
@@ -138,5 +138,16 @@
   "MRTelegram.AttachFull": "Hand over in full",
   "MRTelegram.AttachFullHint": "They can open the sheet, drag it to theirs or claim it.",
   "MRTelegram.AttachShared": "{player} can now see «{name}» (observer permission).",
-  "MRTelegram.DragToSheet": "Drag onto a sheet"
+  "MRTelegram.DragToSheet": "Drag onto a sheet",
+  "MRTelegram.PopOut": "Pop out to a separate window",
+  "MRTelegram.Dock": "Return to Foundry",
+  "MRTelegram.TemplateTo": "Send to",
+  "MRTelegram.TemplateSearch": "Search saved texts",
+  "MRTelegram.TemplateNew": "New text",
+  "MRTelegram.TemplateUse": "Put in the message box",
+  "MRTelegram.TemplateEdit": "Edit",
+  "MRTelegram.TemplateDelete": "Delete",
+  "MRTelegram.TemplateConfirm": "Delete the saved text “{name}”?",
+  "MRTelegram.TemplateSent": "Sent to {names}.",
+  "MRTelegram.Errors.Popup": "The browser blocked the window. Allow pop-ups for Foundry."
 }

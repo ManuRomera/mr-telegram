@@ -35,7 +35,7 @@
   "MRTelegram.SearchAll": "Buscar en todas las conversaciones",
   "MRTelegram.NoResults": "Sin resultados.",
   "MRTelegram.Bulk": "Envío múltiple privado",
-  "MRTelegram.Templates": "Plantillas rápidas",
+  "MRTelegram.Templates": "Textos guardados",
   "MRTelegram.Save": "Guardar",
   "MRTelegram.Notes": "Notas privadas",
   "MRTelegram.Accessibility": "Accesibilidad",
@@ -138,5 +138,16 @@
   "MRTelegram.AttachFull": "Entregar completo",
   "MRTelegram.AttachFullHint": "Podrá abrir la ficha, arrastrarlo a la suya o recogerlo.",
   "MRTelegram.AttachShared": "{player} ya puede ver «{name}» (permiso de observador).",
-  "MRTelegram.DragToSheet": "Arrastra a una ficha"
+  "MRTelegram.DragToSheet": "Arrastra a una ficha",
+  "MRTelegram.PopOut": "Sacar a una ventana aparte",
+  "MRTelegram.Dock": "Devolver a Foundry",
+  "MRTelegram.TemplateTo": "Enviar a",
+  "MRTelegram.TemplateSearch": "Buscar texto guardado",
+  "MRTelegram.TemplateNew": "Nuevo texto",
+  "MRTelegram.TemplateUse": "Poner en la caja de mensaje",
+  "MRTelegram.TemplateEdit": "Editar",
+  "MRTelegram.TemplateDelete": "Borrar",
+  "MRTelegram.TemplateConfirm": "¿Borrar el texto guardado «{name}»?",
+  "MRTelegram.TemplateSent": "Enviado a {names}.",
+  "MRTelegram.Errors.Popup": "El navegador ha bloqueado la ventana. Permite las ventanas emergentes para Foundry."
 }

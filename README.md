@@ -31,7 +31,9 @@ MR- Telegram turns the former “The Rateful Eight · Private Telegraph v7” ma
 
 ### Included features
 - Private GM ↔ player channels, offline delivery and unread counters.
-- Floating receiver, replies, pins, search, GM global search, private bulk send, quick templates and private GM notes.
+- Floating receiver, replies, pins, search, GM global search, private bulk send and private GM notes.
+- Unlimited saved texts for the GM (stored in the world, with edit, delete and search), sent to one or several players in one click.
+- Pop-out window to run the messenger from a second screen.
 - Secret system-agnostic rolls with optional Dice So Nice visualization only for the GM and controlled reveal.
 - Optional Mausritter adapter: STR/DEX/WIL saves with normal/advantage/disadvantage while keeping the core module system-agnostic.
 - Item/document/image/link attachments; Items can be claimed into the player's actor.
