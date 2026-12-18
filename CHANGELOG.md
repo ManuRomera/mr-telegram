@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2
+
+- La ventana no se abre nunca sola: solo con el botón flotante o Ctrl+Mayús+M (en 1.3.1 seguía abriéndose una vez en cada mundo nuevo).
+
 ## 1.3.1
 
 - La ventana ya no se abre sola al arrancar el mundo: solo la primera vez que se activa el módulo (Dirección). Se quita la opción «Abrir al entrar».

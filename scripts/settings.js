@@ -43,7 +43,6 @@ export function registerSettings() {
   });
   game.settings.register(MODULE_ID, "customTheme", { scope:"client", config:false, type:String, default:"{}" });
   game.settings.register(MODULE_ID, "templates", { scope:"client", config:false, type:String, default:"[]" });
-  game.settings.register(MODULE_ID, "welcomed", { scope:"world", config:false, type:Boolean, default:false, restricted:true });
   game.settings.register(MODULE_ID, "legacyImportDone", { scope:"world", config:false, type:Boolean, default:false, restricted:true });
 }
 
