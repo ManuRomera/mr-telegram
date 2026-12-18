@@ -14,10 +14,6 @@ export function registerSettings() {
     scope: "client", config: true, type: String, default: "world",
     choices: { world: game.i18n.localize("MRTelegram.Theme.World"), ...Object.fromEntries(Object.entries(THEMES).map(([k,v]) => [k, game.i18n.localize(v.label)])), custom: game.i18n.localize("MRTelegram.Theme.Custom") }
   });
-  game.settings.register(MODULE_ID, "autoOpen", {
-    name: "MRTelegram.Settings.AutoOpen.Name", hint: "MRTelegram.Settings.AutoOpen.Hint",
-    scope: "client", config: true, type: Boolean, default: false
-  });
   game.settings.register(MODULE_ID, "sound", {
     name: "MRTelegram.Settings.Sound.Name", hint: "MRTelegram.Settings.Sound.Hint",
     scope: "client", config: true, type: Boolean, default: true
@@ -47,6 +43,7 @@ export function registerSettings() {
   });
   game.settings.register(MODULE_ID, "customTheme", { scope:"client", config:false, type:String, default:"{}" });
   game.settings.register(MODULE_ID, "templates", { scope:"client", config:false, type:String, default:"[]" });
+  game.settings.register(MODULE_ID, "welcomed", { scope:"world", config:false, type:Boolean, default:false, restricted:true });
   game.settings.register(MODULE_ID, "legacyImportDone", { scope:"world", config:false, type:Boolean, default:false, restricted:true });
 }
 

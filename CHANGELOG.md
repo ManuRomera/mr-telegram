@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+- La ventana ya no se abre sola al arrancar el mundo: solo la primera vez que se activa el módulo (Dirección). Se quita la opción «Abrir al entrar».
+
 ## 1.3.0
 
 - **Ventana aparte**: botón en la cabecera para sacar el Telegram de Foundry y llevarlo a otra pantalla; al cerrarla vuelve a Foundry.

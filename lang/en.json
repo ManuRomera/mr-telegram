@@ -74,8 +74,6 @@
   "MRTelegram.Settings.WorldTheme.Hint": "Recommended theme for everyone. Each user can override it locally.",
   "MRTelegram.Settings.Theme.Name": "MR- Telegram: theme",
   "MRTelegram.Settings.Theme.Hint": "Use the world theme or choose a personal one.",
-  "MRTelegram.Settings.AutoOpen.Name": "Open on login",
-  "MRTelegram.Settings.AutoOpen.Hint": "Automatically opens MR- Telegram when the world loads.",
   "MRTelegram.Settings.Sound.Name": "Sound notification",
   "MRTelegram.Settings.Sound.Hint": "Play a short alert for incoming messages.",
   "MRTelegram.Settings.NotificationSound.Name": "Message sound",
