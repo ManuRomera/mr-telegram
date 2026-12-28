@@ -78,6 +78,12 @@ Copia la carpeta `mr-telegram` en `Data/modules/`, reinicia Foundry, activa **MR
 ## Manifest
 `https://raw.githubusercontent.com/ManuRomera/mr-telegram/main/module.json`
 
+## Licencia · License
+
+[MIT](LICENSE) © Manu Romera. El logotipo MR queda fuera. Sonidos de Kenney, [CC0](sounds/LICENSE-KENNEY.txt).
+
+[MIT](LICENSE) © Manu Romera. The MR logo is not covered. Sounds by Kenney, [CC0](sounds/LICENSE-KENNEY.txt).
+
 ---
 
 <p align="center">
